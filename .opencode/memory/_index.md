@@ -16,7 +16,7 @@
 - [[twitch-subscription-tier-display]] — Twitch subscription tier wording and role-name display rules
 
 ## observability
-- [[grafana-coordinator-dashboard]] — Coordinator dashboard counter panels use interval event counts
+- [[grafana-coordinator-dashboard]] — Coordinator dashboard panels, WebSub health row, and validation notes
 - [[grafana-loki-log-dashboard]] — Importable Grafana 10 Loki log dashboard and live verification
 
 ## bot
@@ -30,6 +30,9 @@
 - [[bot-youtube-member-authorization]] — YouTube member authorization, Brand Account OAuth pitfalls
 - [[bot-youtube-api-surface]] — Bot YouTube Data API call paths observed in the 2026-11-21 source scan
 - [[bot-youtube-video-page-status]] — YouTube watch-page status classification and cross-repo caller behavior
+- [[bot-youtube-websub-health-check]] — Daily Hub checks, Atom fallback, callback-delivery diagnosis, and deployment constraints
+- [[bot-youtube-websub-waf-incident]] — Cloudflare WAF and UniFi region blocking that disrupted WebSub callbacks, diagnosis, and short-term recovery verification
+- [[bot-frss-single-channel-resubscribe]] — FRSS modes, single-channel resubscribe, canonical IDs, and cross-process lock caveat
 - [[youtube-start-notification-fallback]] — API-confirmed YouTube start notices when yt-dlp has no usable formats
 - [[youtube-ytdlp-error-owner-dm]] — Cross-repo yt-dlp no-format alert, owner DM and global 24-hour deduplication
 - [[bot-youtube-websub]] — YouTube WebSub canonical topic URL contract
