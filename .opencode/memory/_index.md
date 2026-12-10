@@ -7,6 +7,7 @@
 ## backend
 - [[backend-discord-oauth-session]] — Discord OAuth session retains encrypted provider token
 - [[backend-admin-guild-authorization]] — Guild authorization and admin endpoints
+- [[backend-external-webhook-endpoints]] — Backend vendor webhook and event callback paths for ingress and WAF rules
 - [[redis-admin-settings-bridge]] — Backend-to-Notifier Redis bridge
 - [[shared-oauth-token-encryption]] — Shared OAuth token key handling
 
