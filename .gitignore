@@ -3,3 +3,6 @@ dotnet_with_yt-dlp/.latestVersion
 
 # 手動備份檔
 *.bak-*
+
+# OpenChamber 截圖
+.openchamber/screenshots/
