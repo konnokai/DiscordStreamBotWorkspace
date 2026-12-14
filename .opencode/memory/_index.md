@@ -29,9 +29,13 @@
 - [[bot-twitch-subscription-commands]] — Twitch subscription slash command rename and localization contract
 - [[bot-twitch-subscription-reverification]] — Hourly Twitch subscription re-verification cycle, locking, rate limits
 - [[bot-youtube-member-authorization]] — YouTube member authorization, Brand Account OAuth pitfalls
-- [[bot-youtube-api-surface]] — Bot YouTube Data API call paths observed in the 2026-11-21 source scan
+- [[bot-youtube-api-surface]] — Bot YouTube Data API call paths, request fields, and dated quota estimates
+- [[bot-youtube-detection-edge-cases]] — Incomplete live metadata, polling cooldowns, and chat-only video handling
+- [[bot-youtube-notification-classification]] — Shared YouTube channel classification and notification recipients
+- [[bot-youtube-notification-flow]] — Bot notification and reminder behavior, safety rules, and historical tradeoffs
 - [[bot-youtube-video-page-status]] — YouTube watch-page status classification and cross-repo caller behavior
 - [[bot-youtube-websub-health-check]] — Daily Hub checks, Atom fallback, callback-delivery diagnosis, and deployment constraints
+- [[bot-youtube-notification-pipeline-review]] — Dated review findings for the Bot YouTube detection-to-Discord path
 - [[bot-youtube-websub-waf-incident]] — Cloudflare WAF and UniFi region blocking that disrupted WebSub callbacks, diagnosis, and short-term recovery verification
 - [[bot-frss-single-channel-resubscribe]] — FRSS modes, single-channel resubscribe, canonical IDs, and cross-process lock caveat
 - [[youtube-start-notification-fallback]] — API-confirmed YouTube start notices when yt-dlp has no usable formats
@@ -46,6 +50,8 @@
 
 ## tooling
 - [[youtube-issue-monitor-input-shape]] — Nested issue fields in YouTube Issue Monitor input.json
+- [[youtube-issue-monitor-workspace-roots]] — YouTube Issue Monitor's explicit repository list for workspace snapshots
 - [[graphify-query-guidance]] — Explicit repository selection and broad-query truncation
 - [[opencode-project-skills]] — Bot skill location and workspace-root discovery configuration
+- [[opencode-heavy-dotnet-wait]] — Avoiding PowerShell waits on reusable MSBuild processes during heavy-run builds
 - [[yt-dlp-youtube-challenge]] — YouTube n-challenge failure cause, yt-dlp fix, and dated StreamRecordTools image update
