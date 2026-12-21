@@ -17,8 +17,9 @@
 - [[twitch-subscription-tier-display]] — Twitch subscription tier wording and role-name display rules
 
 ## observability
-- [[grafana-coordinator-dashboard]] — Coordinator dashboard panels, WebSub health row, and validation notes
+- [[grafana-coordinator-dashboard]] — Coordinator dashboard panels, WebSub health, queue latency, Discord rate limits, and validation notes
 - [[grafana-loki-log-dashboard]] — Importable Grafana 10 Loki log dashboard and live verification
+- [[grafana-production-query-access]] — PowerShell access to production Prometheus and Loki through Grafana
 
 ## bot
 - [[bot-admin-settings-service]] — Notifier admin settings snapshot/command service
@@ -33,6 +34,7 @@
 - [[bot-youtube-detection-edge-cases]] — Incomplete live metadata, polling cooldowns, and chat-only video handling
 - [[bot-youtube-notification-classification]] — Shared YouTube channel classification and notification recipients
 - [[bot-youtube-notification-flow]] — Bot notification and reminder behavior, safety rules, and historical tradeoffs
+- [[bot-notifier-notification-concurrency]] — YouTube delivery concurrency, checkpoint safety, cross-platform adoption criteria, queue latency, Discord rate limits, and production results
 - [[bot-youtube-video-page-status]] — YouTube watch-page status classification and cross-repo caller behavior
 - [[bot-youtube-websub-health-check]] — Daily Hub checks, Atom fallback, callback-delivery diagnosis, and deployment constraints
 - [[bot-youtube-notification-pipeline-review]] — Dated review findings for the Bot YouTube detection-to-Discord path
