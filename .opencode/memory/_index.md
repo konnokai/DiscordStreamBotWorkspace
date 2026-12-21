@@ -38,7 +38,7 @@
 - [[bot-youtube-video-page-status]] — YouTube watch-page status classification and cross-repo caller behavior
 - [[bot-youtube-websub-health-check]] — Daily Hub checks, Atom fallback, callback-delivery diagnosis, and deployment constraints
 - [[bot-youtube-notification-pipeline-review]] — Dated review findings for the Bot YouTube detection-to-Discord path
-- [[bot-youtube-websub-waf-incident]] — Cloudflare WAF and UniFi region blocking that disrupted WebSub callbacks, diagnosis, and short-term recovery verification
+- [[bot-youtube-websub-waf-incident]] — Cloudflare WAF and UniFi region blocking that disrupted WebSub callbacks, the current webhook bypass rule, and the 2026-12-21 recheck
 - [[bot-frss-single-channel-resubscribe]] — FRSS modes, single-channel resubscribe, canonical IDs, and cross-process lock caveat
 - [[youtube-start-notification-fallback]] — API-confirmed YouTube start notices when yt-dlp has no usable formats
 - [[youtube-ytdlp-error-owner-dm]] — Cross-repo yt-dlp no-format alert, owner DM and global 24-hour deduplication
