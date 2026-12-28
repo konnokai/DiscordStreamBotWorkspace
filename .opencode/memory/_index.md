@@ -48,7 +48,7 @@
 - [[bot-onboarding]] — Missing notification channel onboarding check
 - [[bot-vps-capacity-planning]] — Dated host resource baseline and VPS provider comparisons, CPU, firewall, and migration criteria
 - [[bot-chzzk-recording]] — CHZZK recording delegation to StreamRecordTools, Redis channel, lock, toggles
-- [[streamrecordtools-youtube-reschedule]] — Rescheduled YouTube recording folders, temporary-file cleanup, and validation limits
+- [[streamrecordtools-youtube-reschedule]] — Rescheduled recording folders, temp cleanup, LIVE_STREAM_OFFLINE `.part` rescue, A+B+C SIGINT/merge + HLS fallback + container retention shipped 2026-12-26 (`432a67c`), and validation/deployment limits
 - [[database-schema-ownership]] — MySQL schema and migration ownership
 - [[bot-startup-database-migrations]] — Startup migration flow, deployment review, and legacy database constraints
 
